@@ -22,3 +22,6 @@ Thumbs.db
 # Go
 vendor/
 updater/scraper/testdata/
+
+# Local Claude commands carry tokens and passwords, never commit them
+.claude/
